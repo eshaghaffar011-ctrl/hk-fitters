@@ -63,7 +63,7 @@ function ShopPage() {
 
     const timeoutId = window.setTimeout(() => {
       controller.abort();
-    }, 12000);
+    }, 60000);
 
     const loadProducts = async () => {
       try {
